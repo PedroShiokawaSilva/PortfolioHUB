@@ -58,24 +58,6 @@ Foram realizados testes de organização, documentação e estrutura do reposit�
 
 ---
 
-## 📁 Estrutura do Repositório
-
-```
-PortfolioHUB/
-│
-├── README.md
-├── documentos/
-│   └── plano_de_implantacao.pdf
-│
-├── codigo/
-│   ├── Main.java
-│   └── app.py
-│
-└── imagens/
-    └── capturas_do_projeto.png
-```
-
----
 
 ## 👨‍💻 Autor
 
